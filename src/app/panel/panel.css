@@ -1,0 +1,25 @@
+.panel { max-width: 640px; min-height: 100svh; margin: 0 auto; padding: 24px 20px 64px; font-size: 19px; line-height: 1.35 }
+.panel h1 { font-size: 92px; line-height: 0.9; font-weight: 900; font-variant-numeric: lining-nums } .panel h1 small { font-size: 26px; font-weight: 700 }
+.panel dl { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; margin: 20px 0 8px; padding: 14px 0; border-block: 1px solid var(--oro-hondo) } .panel dl div { display: flex; flex-direction: column-reverse } .panel dt { font-size: 16px } .panel dd { font-size: 38px; line-height: 1; font-weight: 700; font-variant-numeric: lining-nums tabular-nums }
+.panel h2 { margin: 44px 0 14px; font: 700 30px/1 var(--libro), serif }
+.panel :is(input, textarea) { display: block; width: 100%; min-height: 48px; margin-top: 4px; padding: 10px 12px; font: inherit; color: var(--oro); background: #0d2422; border: 1px solid #7c7348; border-radius: 0; color-scheme: dark }
+.panel label { display: block; margin-bottom: 14px } .panel form p { margin: -8px 0 16px; font-size: 17px; color: #cfc79f }
+.panel button { min-height: 48px; padding: 8px 16px; font-weight: 700; border: 1px solid var(--oro-hondo) } .panel :is(form > button, .filtros [aria-pressed=true]) { color: var(--tinta); background: var(--oro-hondo) } .panel button:disabled { opacity: 0.55 }
+.filtros, .fila { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px }
+.panel ul { padding: 0; list-style: none; border-top: 1px solid #4b4a30 } .panel li { padding: 4px 0 10px; border-bottom: 1px solid #4b4a30 } .panel li > p { font-size: 18px; overflow-wrap: anywhere }
+.panel summary { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 14px; padding: 10px 0; cursor: pointer; list-style: none } .panel summary b { font-size: 22px } .panel summary span { font-size: 17px; color: #cfc79f } .panel summary [data-r=si] { color: #b9e6a8 } .panel summary [data-r=no] { color: #ffb39c }
+.edita { display: grid; gap: 10px; padding: 6px 0 14px } .edita label { margin: 0 } .edita .marca { display: flex; align-items: center; gap: 12px; min-height: 48px } .edita .marca input { width: 24px; min-height: 24px; margin: 0; accent-color: var(--oro-hondo) }
+.panel .borra { color: #ffb39c; border-color: #a5523f } .mal { min-height: 1.4em; color: #ffb39c } .vacio { padding: 18px 0; font-size: 21px } .sale { margin-top: 48px }
+.entra { padding-top: 14svh } .entra h1 { margin-bottom: 26px; font-size: 64px }
+.medio :is(video, canvas, img) { display: block; width: 100%; object-fit: cover; margin-bottom: 14px; background: #0d2422; filter: grayscale(1) } .medio .fuente { position: absolute; width: 2px; height: 2px; opacity: 0.01; pointer-events: none }
+.panel input[type=range] { padding: 0; border: 0; background: none; accent-color: var(--oro-hondo) } .panel output { float: right; color: #cfc79f } .panel .fuerte { color: var(--tinta); background: var(--oro-hondo) } .panel input[type=file] { padding: 9px }
+.prensa fieldset { display: grid; gap: 6px; margin: 0 0 18px; padding: 0; border: 0 } .prensa summary b { flex: 1 1 60% } .prensa ul { margin-bottom: 16px }
+.panel button.fuerte { color: var(--tinta) } .guarda { padding: 12px 0 } .guarda[data-cambiado] { position: sticky; bottom: 0; background: var(--noche); border-top: 1px solid var(--oro-hondo) }
+.panel form p[role=status] { margin: 10px 0 0 }
+.prensa li { position: relative; padding-inline: 48px 0; transition: background-color 160ms ease } .prensa li[data-cogida] { background: #17332f } .prensa li summary { padding-right: 100px; min-height: 60px; align-content: center }
+.asa { position: absolute; left: 0; top: 10px; display: grid; place-items: center; width: 44px; height: 48px; cursor: grab; touch-action: none; user-select: none; -webkit-user-select: none } [data-cogida] .asa { cursor: grabbing } .asa svg { width: 24px; fill: none; stroke: var(--oro-hondo); stroke-width: 2; stroke-linecap: round }
+.flechas { position: absolute; z-index: 1; right: 0; top: 10px; display: flex; gap: 4px } .panel .flechas button { width: 44px; padding: 0; font-size: 22px; line-height: 1 } .panel .flechas button:disabled { opacity: 0.25 } .prensa .edita { margin-left: -48px }
+.panel form.prensa > p { margin: 0 0 10px }
+.panel .flechas button { text-align: center }
+.en-demo { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; margin-bottom: 28px; padding-bottom: 16px; border-bottom: 1px solid #4b4a30; font-size: 18px } .en-demo a { color: var(--oro) }
+.panel form .sin-clave { margin: 0 0 16px }

@@ -1,0 +1,12 @@
+.env*
+!.env.example
+node_modules/
+.next/
+capturas/
+__pycache__/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+.DS_Store
+supabase/.temp/
+supabase/.branches/

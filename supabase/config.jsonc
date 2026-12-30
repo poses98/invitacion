@@ -1,0 +1,11 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  // Solo lo que esta web cambia; lo que no se declara no se toca al aplicar.
+  "project_id": "invitation",
+  "db": { "major_version": 17 },
+  "auth": {
+    "enable_anonymous_sign_ins": true,
+    // Las sesiones las pide el servidor: todas salen de la misma IP.
+    "rate_limit": { "anonymous_users": 200 }
+  }
+}
